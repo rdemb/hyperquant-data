@@ -1,4 +1,4 @@
-✅ **Dane skanera świeże** — sprawdzono 2026-12-13 08:22 UTC
+✅ **Dane skanera świeże** — sprawdzono 2026-12-13 20:22 UTC
 
 | Miara | Wartość |
 |---|---|
@@ -13,8 +13,8 @@
 | Wiek niezależnej weryfikacji dziennika | 2 h |
 | Pokrycie OI | 49.3% |
 | Mediana wieku pozycji (ważona) | 3 min |
-| Konta po transakcji bez odczytu | 631, czekanie p50 5 min, p90 12 min |
-| Pozycje / adresy | 35770 / 50000 |
-| Błędy API (od startu procesu) | 3 |
+| Konta po transakcji bez odczytu | 375, czekanie p50 6 min, p90 12 min |
+| Pozycje / adresy | 36976 / 50000 |
+| Błędy API (od startu procesu) | 10 |
 
 Źródło: https://raw.githubusercontent.com/rdemb/hyperquant-data/main
