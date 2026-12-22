@@ -1,4 +1,4 @@
-✅ **Dane skanera świeże** — sprawdzono 2026-12-21 22:52 UTC
+✅ **Dane skanera świeże** — sprawdzono 2026-12-22 10:52 UTC
 
 | Miara | Wartość |
 |---|---|
@@ -9,12 +9,12 @@
 | Wiek laboratorium folkloru | 50 min |
 | Wiek warstwy wielorybów | 2 min |
 | Wiek rejestru rynków | 19 min |
-| Wiek ogona na żywo | 5 s |
+| Wiek ogona na żywo | 2 s |
 | Wiek niezależnej weryfikacji dziennika | 4 h |
 | Pokrycie OI | 49.4% |
-| Mediana wieku pozycji (ważona) | 3 min |
-| Konta po transakcji bez odczytu | 918, czekanie p50 11 min, p90 14 min |
-| Pozycje / adresy | 35600 / 50000 |
-| Błędy API (od startu procesu) | 7 |
+| Mediana wieku pozycji (ważona) | 2 min |
+| Konta po transakcji bez odczytu | 1270, czekanie p50 13 min, p90 15 min |
+| Pozycje / adresy | 34851 / 50000 |
+| Błędy API (od startu procesu) | 16 |
 
 Źródło: https://raw.githubusercontent.com/rdemb/hyperquant-data/main
